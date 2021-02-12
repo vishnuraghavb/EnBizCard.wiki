@@ -6,16 +6,7 @@ EnBizCard is a free and open-source front-end web application that helps you cre
 
 # 🎉 First Off, Thank You for Using EnBizCard!
 
-## Please follow these instructions to get your digital business cards online.
-
-
-Digital Business Card Generator is a free and open-source front-end web application that lets user to quickly generate an interactive and responsive HTML-based digital business card that can be hosted in their website.
-
-Visit https://dbizcard.vercel.app/ for more
-
------------------------------------------------------------------------
-
-Follow the instructions given below to get your generated digital business card online
+## Follow the instructions given below to get your digital business cards online
 
 
 The folder named "{{
