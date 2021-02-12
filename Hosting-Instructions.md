@@ -1,11 +1,12 @@
-# EnBizCard - An Open-Source Digital Business Card Generator
-EnBizCard helps you create beautiful, responsive HTML‑based digital business cards that can be hosted on your website.
+### EnBizCard - An Open-Source Digital Business Card Generator
 
-#### [Learn more](https://github.com/vishnuraghavb/EnBizCard)
-# Hosting Instructions
-🎉 First off, thank you for using EnBizCard!
+EnBizCard is a free and open-source front-end web application that helps you create beautiful, responsive HTML-based digital business cards that can be hosted on your website.
 
-#### Please follow these instructions to get your digital business cards online.
+#### [Create your own](https://enbizcard.vercel.app/) | [Learn more](https://github.com/vishnuraghavb/EnBizCard/)
+
+# 🎉 First Off, Thank You for Using EnBizCard!
+
+## Please follow these instructions to get your digital business cards online.
 
 
 Digital Business Card Generator is a free and open-source front-end web application that lets user to quickly generate an interactive and responsive HTML-based digital business card that can be hosted in their website.
