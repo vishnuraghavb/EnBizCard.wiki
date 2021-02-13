@@ -1,8 +1,9 @@
 ### 🎉 First Off, Thank You for Using EnBizCard!
 EnBizCard is a free and open-source front-end web application that helps you create beautiful, responsive HTML-based digital business cards that can be hosted on your website.
 #### [Learn more](https://github.com/vishnuraghavb/EnBizCard/) | [Create your own](https://enbizcard.vercel.app/)
-# Hosting Guide
-## Please follow the instructions as per your category to get your digital business card online.
+<br/>
+
+# Please follow the instructions as per your category to get your digital business card online.
 <br/>
 
 > Your digital business card files are in the folder you just extracted from your downloaded ZIP file. This folder will be referred to as the "**bizcard folder**" throughout this guide.
